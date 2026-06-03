@@ -1,0 +1,12 @@
+# Source materials (kept locally, not published)
+*.pdf
+*.zip
+
+# Build / scratch
+shot_*.png
+extracted/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log

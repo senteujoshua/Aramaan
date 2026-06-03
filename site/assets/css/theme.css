@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Armaan Restaurant — Theme stylesheet
+   Design system: "Warm Heritage Modern"
+   EB Garamond (serif headings) + Hanken Grotesk (sans body)
+   ========================================================================== */
+
+:root {
+  --primary: #9e3d00;
+  --primary-container: #c64f00;
+  --clay-earth: #a04000;
+  --charcoal: #1a1a1a;
+  --ivory: #faf9f6;
+  --on-surface: #191c1d;
+  --secondary: #635e53;
+  --on-surface-variant: #594238;
+  --outline-variant: #e0c0b2;
+  --inverse-surface: #2e3132;
+  --gold: #c9a227;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--ivory);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Frosted sticky header */
+.glass-header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(250, 249, 246, 0.82);
+}
+
+/* Reveal-on-scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* WhatsApp floating action button */
+.fab-whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 60;
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  background: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.fab-whatsapp:hover { transform: scale(1.08); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28); }
+.fab-whatsapp svg { width: 30px; height: 30px; fill: #fff; }
+
+/* Menu category sticky tabs */
+.menu-tab.active {
+  background-color: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+/* Mobile nav drawer */
+.nav-drawer {
+  transition: transform 0.3s ease;
+}
+
+/* Testimonial slider track */
+.slider-track {
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+.slider-track > * { scroll-snap-align: center; }
+.slider-track::-webkit-scrollbar { display: none; }
+.slider-track { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Subtle dotted pattern */
+.dot-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 36px 36px;
+}

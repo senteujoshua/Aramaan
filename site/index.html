@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Armaan Restaurant | Indian & Mughlai Fine-Casual Dining in Nairobi</title>
+<meta name="description" content="Armaan Restaurant on Mpaka Road, Westlands — authentic Indian, Mughlai & tandoori cuisine in the heart of Nairobi. Dine-in, takeaway and delivery. Book a table today." />
+<link rel="canonical" href="https://www.armaanrestaurant.co.ke/" />
+<meta property="og:title" content="Armaan Restaurant — Indian & Mughlai Dining, Nairobi" />
+<meta property="og:description" content="Authentic Indian, Mughlai & tandoori cuisine on Mpaka Road, Westlands. Dine-in, takeaway and delivery." />
+<meta property="og:type" content="restaurant" />
+<meta property="og:image" content="assets/img/tandoori-chicken.png" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script src="assets/js/config.js"></script>
+<link rel="stylesheet" href="assets/css/theme.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Armaan Restaurant",
+  "servesCuisine": ["Indian", "Mughlai", "Tandoori"],
+  "priceRange": "KES 1,000–3,500",
+  "address": { "@type": "PostalAddress", "streetAddress": "Mpaka Road, Zahid Park, Westlands", "addressLocality": "Nairobi", "addressCountry": "KE" },
+  "telephone": "+254706202222",
+  "openingHours": "Mo-Su 12:00-22:00",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "73" },
+  "geo": { "@type": "GeoCoordinates", "latitude": -1.2597685, "longitude": 36.8087195 }
+}
+</script>
+</head>
+<body class="font-sans text-on-surface antialiased">
+
+<!-- ============ HEADER ============ -->
+<header class="w-full top-0 sticky z-50 glass-header border-b border-outline-variant">
+  <nav class="flex justify-between items-center h-20 px-gutter max-w-container mx-auto">
+    <a href="index.html" class="font-serif text-2xl md:text-3xl font-semibold text-clay-earth tracking-tight">Armaan<span class="text-on-surface">.</span></a>
+    <div class="hidden md:flex items-center gap-7">
+      <a href="index.html" class="text-sm font-medium text-primary">Home</a>
+      <a href="menu.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">Menu</a>
+      <a href="reservations.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">Reservations</a>
+      <a href="about.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">About</a>
+      <a href="contact.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="hidden lg:block text-[11px] font-bold uppercase tracking-[0.12em] text-on-surface-variant">Mpaka Rd, Westlands</span>
+      <a href="reservations.html" class="hidden sm:inline-block bg-primary text-on-primary px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-primary-container transition-all active:scale-95">Book a Table</a>
+      <button data-nav-toggle aria-label="Open menu" class="md:hidden text-on-surface p-1"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile drawer -->
+<div data-nav-backdrop class="hidden fixed inset-0 bg-black/40 z-50 md:hidden"></div>
+<aside data-nav-drawer class="nav-drawer fixed top-0 right-0 h-full w-72 bg-ivory-base z-50 translate-x-full shadow-2xl md:hidden p-6">
+  <div class="flex justify-between items-center mb-10">
+    <span class="font-serif text-2xl text-clay-earth font-semibold">Armaan</span>
+    <button data-nav-close aria-label="Close menu" class="p-1"><span class="material-symbols-outlined">close</span></button>
+  </div>
+  <nav class="flex flex-col gap-5 text-lg font-medium">
+    <a data-nav-close href="index.html" class="text-primary">Home</a>
+    <a data-nav-close href="menu.html" class="text-on-surface">Menu</a>
+    <a data-nav-close href="reservations.html" class="text-on-surface">Reservations</a>
+    <a data-nav-close href="about.html" class="text-on-surface">About</a>
+    <a data-nav-close href="contact.html" class="text-on-surface">Contact</a>
+  </nav>
+  <a data-nav-close href="reservations.html" class="mt-10 block text-center bg-primary text-on-primary px-5 py-3 rounded-lg text-sm font-bold uppercase tracking-wider">Book a Table</a>
+  <a href="tel:+254706202222" class="mt-3 block text-center border border-outline text-on-surface px-5 py-3 rounded-lg text-sm font-bold uppercase tracking-wider">Call to Order</a>
+</aside>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="relative min-h-[620px] md:min-h-[760px] flex items-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="assets/img/tandoori-chicken.png" alt="Tandoori grilled chicken at Armaan Restaurant" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/30"></div>
+    </div>
+    <div class="relative z-10 max-w-container mx-auto px-gutter w-full">
+      <div class="max-w-2xl text-white reveal is-visible">
+        <div class="flex items-center gap-2 mb-5">
+          <div class="flex text-gold">
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star_half</span>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-[0.12em]">4.2 · 73 Google reviews</span>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] mb-6">A Taste of India,<br />in the Heart of Westlands</h1>
+        <p class="text-lg text-white/85 mb-8 max-w-lg">Slow-cooked curries, clay-oven tandoori and fragrant biryani — authentic Indian &amp; Mughlai cooking, served warm in a family restaurant on Mpaka Road, Nairobi.</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="menu.html" class="bg-primary text-on-primary px-7 py-4 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-primary-container transition-all active:scale-95">Explore the Menu</a>
+          <a href="reservations.html" class="border border-white/70 text-white px-7 py-4 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-white/10 transition-all">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INFO BAR ============ -->
+  <section class="bg-charcoal-accent text-white">
+    <div class="max-w-container mx-auto px-gutter grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
+      <div class="py-6 px-4 flex items-center gap-3">
+        <span class="material-symbols-outlined text-gold">schedule</span>
+        <div><p class="text-[11px] uppercase tracking-wider text-white/60">Open Daily</p><p class="text-sm font-medium">12:00 PM – 10:00 PM</p></div>
+      </div>
+      <div class="py-6 px-4 flex items-center gap-3">
+        <span class="material-symbols-outlined text-gold">restaurant</span>
+        <div><p class="text-[11px] uppercase tracking-wider text-white/60">Dining</p><p class="text-sm font-medium">Dine-in · Takeaway · Delivery</p></div>
+      </div>
+      <div class="py-6 px-4 flex items-center gap-3">
+        <span class="material-symbols-outlined text-gold">payments</span>
+        <div><p class="text-[11px] uppercase tracking-wider text-white/60">Per Person</p><p class="text-sm font-medium">KES 1,000 – 3,500</p></div>
+      </div>
+      <div class="py-6 px-4 flex items-center gap-3">
+        <span class="material-symbols-outlined text-gold">call</span>
+        <div><p class="text-[11px] uppercase tracking-wider text-white/60">Order / Delivery</p><a href="tel:+254706202222" class="text-sm font-medium hover:text-gold">0706 202 222</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED DISHES ============ -->
+  <section class="py-16 md:py-24 bg-surface-container-lowest">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.15em] text-clay-earth block mb-3">From Our Kitchen</span>
+        <h2 class="font-serif text-4xl md:text-5xl font-semibold">Guest Favourites</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- card -->
+        <article class="reveal group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-xl transition-all">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="assets/img/kadai-chicken.png" alt="Butter Chicken" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start gap-3 mb-2">
+              <h3 class="font-serif text-2xl font-medium">Butter Chicken</h3>
+              <span class="text-clay-earth font-bold whitespace-nowrap">KES 1,000</span>
+            </div>
+            <p class="text-sm text-secondary">Diced chicken in a buttery tomato curry with whole &amp; ground spices.</p>
+            <span class="inline-block mt-3 bg-gold/15 text-[#8a6d00] border border-gold/30 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Best Seller</span>
+          </div>
+        </article>
+        <article class="reveal group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-xl transition-all" style="transition-delay:80ms">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="assets/img/tandoori-chicken.png" alt="Tandoori Chicken" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start gap-3 mb-2">
+              <h3 class="font-serif text-2xl font-medium">Tandoori Chicken</h3>
+              <span class="text-clay-earth font-bold whitespace-nowrap">KES 1,000</span>
+            </div>
+            <p class="text-sm text-secondary">Marinated with a blend of herbs and cooked in our clay oven.</p>
+            <span class="inline-block mt-3 bg-primary/10 text-primary border border-primary/20 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Chef's Signature</span>
+          </div>
+        </article>
+        <article class="reveal group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-xl transition-all" style="transition-delay:160ms">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="assets/img/kadai-sabzi.png" alt="Kadai Sabzi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start gap-3 mb-2">
+              <h3 class="font-serif text-2xl font-medium">Kadai Sabzi</h3>
+              <span class="text-clay-earth font-bold whitespace-nowrap">KES 900</span>
+            </div>
+            <p class="text-sm text-secondary">Mixed vegetables cooked with fresh spices in a kadai.</p>
+            <span class="inline-block mt-3 bg-green-50 text-green-800 border border-green-200 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Veg</span>
+          </div>
+        </article>
+      </div>
+      <div class="text-center mt-12 reveal">
+        <a href="menu.html" class="inline-flex items-center gap-2 border border-charcoal-accent text-charcoal-accent px-7 py-3.5 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-charcoal-accent hover:text-white transition-all">View Full Menu <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT PREVIEW ============ -->
+  <section class="py-16 md:py-24 bg-ivory-base">
+    <div class="max-w-container mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="relative reveal">
+        <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl">
+          <img src="assets/img/naan-curry-platter.png" alt="Fresh naan, curry and raita at Armaan Restaurant" class="w-full h-full object-cover" />
+        </div>
+        <div class="absolute -bottom-6 -right-4 lg:-right-6 bg-clay-earth text-white p-6 lg:p-8 rounded-xl max-w-[230px] hidden sm:block">
+          <p class="font-serif text-xl italic leading-snug">"Cooked the way family cooks — with time, spice and warmth."</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.15em] text-clay-earth block mb-3">Our Story</span>
+        <h2 class="font-serif text-4xl md:text-5xl font-semibold mb-6 leading-tight">A Family Kitchen on Mpaka Road</h2>
+        <p class="text-lg text-secondary mb-5 leading-relaxed">Armaan is a family restaurant built around the food we grew up on — rich Mughlai curries, smoky tandoori grills and biryani layered with whole spices. Every dish is made fresh, to order, the way it should be.</p>
+        <p class="text-secondary mb-8 leading-relaxed">Tucked into Zahid Park off Mpaka Road in Westlands, our dining room is made for long lunches, easy dinners and the kind of evenings where no one's in a hurry to leave.</p>
+        <div class="grid grid-cols-3 gap-6 border-t border-outline-variant pt-8">
+          <div><span class="font-serif text-3xl text-clay-earth font-semibold block">100+</span><span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Dishes on the menu</span></div>
+          <div><span class="font-serif text-3xl text-clay-earth font-semibold block">4.2★</span><span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Google rating</span></div>
+          <div><span class="font-serif text-3xl text-clay-earth font-semibold block">Daily</span><span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Open till 10pm</span></div>
+        </div>
+        <a href="about.html" class="inline-flex items-center gap-2 mt-8 text-primary font-bold text-sm uppercase tracking-wider hover:gap-3 transition-all">Read our story <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU CATEGORIES STRIP ============ -->
+  <section class="py-16 md:py-24 bg-surface-container-lowest">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.15em] text-clay-earth block mb-3">Explore by Course</span>
+        <h2 class="font-serif text-4xl md:text-5xl font-semibold">Something for Every Table</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 reveal">
+        <a href="menu.html#cat-tandoor" class="group relative rounded-xl overflow-hidden aspect-[4/3]"><img src="assets/img/chicken-wings.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Tandoor & Grills"/><span class="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors"></span><span class="absolute bottom-4 left-4 text-white font-serif text-xl">Tandoor &amp; Grills</span></a>
+        <a href="menu.html#cat-chicken" class="group relative rounded-xl overflow-hidden aspect-[4/3]"><img src="assets/img/kadai-chicken.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Chicken"/><span class="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors"></span><span class="absolute bottom-4 left-4 text-white font-serif text-xl">Chicken</span></a>
+        <a href="menu.html#cat-biryani" class="group relative rounded-xl overflow-hidden aspect-[4/3]"><img src="assets/img/chicken-fried-rice.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Biryani & Rice"/><span class="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors"></span><span class="absolute bottom-4 left-4 text-white font-serif text-xl">Biryani &amp; Rice</span></a>
+        <a href="menu.html#cat-vegetarian" class="group relative rounded-xl overflow-hidden aspect-[4/3]"><img src="assets/img/veg-jalfrezi.png" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Vegetarian"/><span class="absolute inset-0 bg-black/40 group-hover:bg-black/25 transition-colors"></span><span class="absolute bottom-4 left-4 text-white font-serif text-xl">Vegetarian</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="py-16 md:py-24 bg-ivory-base overflow-hidden">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.15em] text-clay-earth block mb-3">What Guests Say</span>
+        <h2 class="font-serif text-4xl md:text-5xl font-semibold">Loved by Nairobi Diners</h2>
+      </div>
+      <div class="slider-track flex gap-6 overflow-x-auto pb-4 -mx-gutter px-gutter reveal">
+        <blockquote class="shrink-0 w-[85%] sm:w-[360px] bg-surface-container-lowest border border-outline-variant rounded-xl p-7">
+          <div class="flex text-gold mb-3"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span></div>
+          <p class="text-secondary leading-relaxed mb-5">"The butter chicken and garlic naan were outstanding — generous portions and properly spiced. Easily one of the best Indian meals we've had in Westlands."</p>
+          <footer class="text-sm font-bold text-on-surface">Priya M. <span class="font-normal text-secondary">· Local Guide</span></footer>
+        </blockquote>
+        <blockquote class="shrink-0 w-[85%] sm:w-[360px] bg-surface-container-lowest border border-outline-variant rounded-xl p-7">
+          <div class="flex text-gold mb-3"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span></div>
+          <p class="text-secondary leading-relaxed mb-5">"Warm, welcoming and family-friendly. We came for a birthday and the staff went out of their way. The mutton biryani is the real deal."</p>
+          <footer class="text-sm font-bold text-on-surface">David K. <span class="font-normal text-secondary">· Nairobi</span></footer>
+        </blockquote>
+        <blockquote class="shrink-0 w-[85%] sm:w-[360px] bg-surface-container-lowest border border-outline-variant rounded-xl p-7">
+          <div class="flex text-gold mb-3"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">star</span><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 0">star_half</span></div>
+          <p class="text-secondary leading-relaxed mb-5">"Great spot for a relaxed dinner. Tandoori platter was smoky and tender, and the mango smoothie was perfect. We'll be back."</p>
+          <footer class="text-sm font-bold text-on-surface">Aisha R. <span class="font-normal text-secondary">· Kilimani</span></footer>
+        </blockquote>
+      </div>
+      <p class="text-center text-sm text-secondary mt-4">Reviews reflect guest sentiment on Google, where Armaan holds a 4.2★ rating.</p>
+    </div>
+  </section>
+
+  <!-- ============ RESERVATION CTA ============ -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-container mx-auto px-gutter">
+      <div class="bg-inverse-surface rounded-2xl p-10 md:p-16 text-center relative overflow-hidden reveal">
+        <div class="absolute inset-0 dot-pattern opacity-60"></div>
+        <div class="relative z-10">
+          <h2 class="font-serif text-4xl md:text-5xl font-semibold text-ivory-base mb-5">Reserve Your Table Tonight</h2>
+          <p class="text-lg text-white/70 max-w-xl mx-auto mb-9">Planning a family dinner, a date or a business lunch? Book in seconds and we'll have your table ready on Mpaka Road.</p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="reservations.html" class="bg-primary text-on-primary px-9 py-4 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:scale-105 transition-all">Make a Reservation</a>
+            <a href="https://wa.me/254706202222?text=Hello%20Armaan%20Restaurant%2C%20I'd%20like%20to%20book%20a%20table." target="_blank" rel="noopener" class="border border-white/40 text-ivory-base px-9 py-4 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-white/5 transition-all inline-flex items-center justify-center gap-2">Book on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="pb-16 md:pb-24" id="location">
+    <div class="max-w-container mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+      <div class="p-8 md:p-12 bg-surface-container-lowest border border-outline-variant rounded-xl flex flex-col justify-center reveal">
+        <h3 class="font-serif text-3xl font-semibold mb-6">Find Us in Westlands</h3>
+        <div class="space-y-6">
+          <div class="flex items-start gap-4"><span class="material-symbols-outlined text-primary">location_on</span><div><p class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1">Address</p><p class="text-on-surface">Mpaka Road, Zahid Park<br/>Westlands, Nairobi, Kenya</p></div></div>
+          <div class="flex items-start gap-4"><span class="material-symbols-outlined text-primary">schedule</span><div><p class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1">Hours</p><p class="text-on-surface">Open daily · 12:00 PM – 10:00 PM</p></div></div>
+          <div class="flex items-start gap-4"><span class="material-symbols-outlined text-primary">call</span><div><p class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1">Reservations &amp; Delivery</p><a href="tel:+254706202222" class="text-on-surface hover:text-primary">0706 202 222</a></div></div>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Armaan+Restaurant+Mpaka+Road+Nairobi" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-8 bg-charcoal-accent text-white px-6 py-3 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-black transition-all w-fit">Get Directions <span class="material-symbols-outlined text-base">directions</span></a>
+      </div>
+      <div class="rounded-xl overflow-hidden min-h-[360px] border border-outline-variant reveal">
+        <iframe title="Armaan Restaurant location map" src="https://www.google.com/maps?q=Armaan+Restaurant+Mpaka+Road+Westlands+Nairobi&output=embed" width="100%" height="100%" style="border:0;min-height:360px" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-charcoal-accent text-white pt-16 pb-8">
+  <div class="max-w-container mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div class="md:col-span-1">
+      <span class="font-serif text-2xl text-white font-semibold block mb-3">Armaan Restaurant</span>
+      <p class="text-white/60 text-sm leading-relaxed max-w-xs">Authentic Indian, Mughlai &amp; tandoori cuisine, served warm in the heart of Westlands, Nairobi.</p>
+    </div>
+    <div>
+      <p class="text-[11px] font-bold uppercase tracking-wider text-gold mb-4">Explore</p>
+      <ul class="space-y-2.5 text-sm text-white/70">
+        <li><a href="menu.html" class="hover:text-white">Menu</a></li>
+        <li><a href="reservations.html" class="hover:text-white">Reservations</a></li>
+        <li><a href="about.html" class="hover:text-white">About Us</a></li>
+        <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-[11px] font-bold uppercase tracking-wider text-gold mb-4">Visit</p>
+      <ul class="space-y-2.5 text-sm text-white/70">
+        <li>Mpaka Road, Zahid Park</li>
+        <li>Westlands, Nairobi</li>
+        <li><a href="tel:+254706202222" class="hover:text-white">0706 202 222</a></li>
+        <li>Open daily · 12pm – 10pm</li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-[11px] font-bold uppercase tracking-wider text-gold mb-4">Follow</p>
+      <ul class="space-y-2.5 text-sm text-white/70">
+        <li><a href="#" class="hover:text-white">Instagram</a></li>
+        <li><a href="#" class="hover:text-white">Facebook</a></li>
+        <li><a href="https://wa.me/254706202222" target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-container mx-auto px-gutter mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-2 text-xs text-white/40">
+    <p>© <span data-year>2026</span> Armaan Restaurant, Nairobi. All rights reserved.</p>
+    <p>Mpaka Road · Westlands · Nairobi, Kenya</p>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a href="https://wa.me/254706202222?text=Hello%20Armaan%20Restaurant!" target="_blank" rel="noopener" class="fab-whatsapp" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.13 6.74 3.05 9.38L1.05 31.4l6.2-1.98A15.9 15.9 0 0 0 16 32C24.83 32 32 24.82 32 16S24.83 0 16.004 0zm9.32 22.6c-.39 1.1-1.94 2.01-3.17 2.28-.84.18-1.94.32-5.64-1.21-4.73-1.96-7.78-6.77-8.02-7.08-.23-.31-1.92-2.56-1.92-4.88s1.22-3.46 1.65-3.94c.36-.39.94-.57 1.5-.57.18 0 .34.01.49.02.43.02.64.04.92.71.35.83 1.2 2.88 1.3 3.09.1.21.17.46.03.74-.13.28-.2.45-.4.69-.2.24-.42.53-.6.71-.2.2-.41.42-.18.81.23.39 1.03 1.7 2.22 2.76 1.53 1.36 2.79 1.78 3.22 1.96.32.13.7.1.94-.16.3-.32.67-.85 1.04-1.37.27-.37.6-.42.95-.29.36.12 2.27 1.07 2.66 1.26.39.2.65.29.74.45.1.18.1.92-.29 2.02z"/></svg>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

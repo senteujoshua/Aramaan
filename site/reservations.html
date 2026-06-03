@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reservations | Armaan Restaurant, Mpaka Road Nairobi</title>
+<meta name="description" content="Book a table at Armaan Restaurant on Mpaka Road, Westlands. Choose your date, time and party size — confirm instantly over WhatsApp or by phone." />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script src="assets/js/config.js"></script>
+<link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+<body class="font-sans text-on-surface antialiased">
+
+<header class="w-full top-0 sticky z-50 glass-header border-b border-outline-variant">
+  <nav class="flex justify-between items-center h-20 px-gutter max-w-container mx-auto">
+    <a href="index.html" class="font-serif text-2xl md:text-3xl font-semibold text-clay-earth tracking-tight">Armaan<span class="text-on-surface">.</span></a>
+    <div class="hidden md:flex items-center gap-7">
+      <a href="index.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">Home</a>
+      <a href="menu.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">Menu</a>
+      <a href="reservations.html" class="text-sm font-medium text-primary">Reservations</a>
+      <a href="about.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">About</a>
+      <a href="contact.html" class="text-sm font-medium text-secondary hover:text-primary transition-colors">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="hidden lg:block text-[11px] font-bold uppercase tracking-[0.12em] text-on-surface-variant">Mpaka Rd, Westlands</span>
+      <a href="tel:+254706202222" class="hidden sm:inline-flex items-center gap-1.5 bg-primary text-on-primary px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-primary-container transition-all"><span class="material-symbols-outlined text-base">call</span>Call Us</a>
+      <button data-nav-toggle aria-label="Open menu" class="md:hidden text-on-surface p-1"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </nav>
+</header>
+
+<div data-nav-backdrop class="hidden fixed inset-0 bg-black/40 z-50 md:hidden"></div>
+<aside data-nav-drawer class="nav-drawer fixed top-0 right-0 h-full w-72 bg-ivory-base z-50 translate-x-full shadow-2xl md:hidden p-6">
+  <div class="flex justify-between items-center mb-10">
+    <span class="font-serif text-2xl text-clay-earth font-semibold">Armaan</span>
+    <button data-nav-close aria-label="Close menu" class="p-1"><span class="material-symbols-outlined">close</span></button>
+  </div>
+  <nav class="flex flex-col gap-5 text-lg font-medium">
+    <a data-nav-close href="index.html" class="text-on-surface">Home</a>
+    <a data-nav-close href="menu.html" class="text-on-surface">Menu</a>
+    <a data-nav-close href="reservations.html" class="text-primary">Reservations</a>
+    <a data-nav-close href="about.html" class="text-on-surface">About</a>
+    <a data-nav-close href="contact.html" class="text-on-surface">Contact</a>
+  </nav>
+</aside>
+
+<main>
+  <section class="bg-charcoal-accent text-white py-16 md:py-20">
+    <div class="max-w-container mx-auto px-gutter text-center">
+      <span class="text-xs font-bold uppercase tracking-[0.15em] text-gold block mb-3">Plan Your Visit</span>
+      <h1 class="font-serif text-5xl md:text-6xl font-semibold mb-4">Book a Table</h1>
+      <p class="text-white/70 max-w-2xl mx-auto text-lg">Tell us when you're coming and we'll have your table ready. We recommend booking 1–2 days ahead for weekend dinners.</p>
+    </div>
+  </section>
+
+  <section class="py-14 md:py-20 bg-ivory-base">
+    <div class="max-w-5xl mx-auto px-gutter grid md:grid-cols-5 gap-10">
+      <!-- Form -->
+      <div class="md:col-span-3">
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 md:p-8">
+          <h2 class="font-serif text-2xl font-semibold mb-1">Reservation Details</h2>
+          <p class="text-sm text-secondary mb-6">Submitting opens WhatsApp with your details ready to send — or call us directly to confirm.</p>
+          <form data-reservation-form class="space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1.5" for="name">Full Name</label>
+                <input id="name" name="name" required type="text" placeholder="Your name" class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1.5" for="phone">Phone Number</label>
+                <input id="phone" name="phone" required type="tel" placeholder="07xx xxx xxx" class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary" />
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-3 gap-5">
+              <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1.5" for="date">Date</label>
+                <input id="date" name="date" required type="date" class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1.5" for="time">Time</label>
+                <input id="time" name="time" required type="time" min="12:00" max="22:00" value="19:00" class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1.5" for="guests">Guests</label>
+                <select id="guests" name="guests" class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary">
+                  <option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10+</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1.5" for="notes">Special Requests <span class="font-normal lowercase tracking-normal text-secondary">(optional)</span></label>
+              <textarea id="notes" name="notes" rows="3" placeholder="High chair, birthday, dietary needs…" class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-primary text-on-primary px-6 py-4 rounded-lg text-xs font-bold uppercase tracking-[0.12em] hover:bg-primary-container transition-all active:scale-[0.99] inline-flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-lg">event_available</span> Request Reservation
+            </button>
+            <p class="text-xs text-secondary text-center">Hours: open daily, 12:00 PM – 10:00 PM. Opens WhatsApp to <strong>0706 202 222</strong>.</p>
+          </form>
+
+          <!-- Confirmation -->
+          <div data-reservation-confirm class="hidden mt-6 rounded-lg border border-green-200 bg-green-50 p-5 flex items-start gap-3">
+            <span class="material-symbols-outlined text-green-700">check_circle</span>
+            <div>
+              <p class="font-semibold text-green-900">Almost done, <span data-confirm-name>there</span>!</p>
+              <p class="text-sm text-green-800 mt-1">We've opened WhatsApp with your booking details — just press send and our team will confirm shortly. If WhatsApp didn't open, call us on <a href="tel:+254706202222" class="underline font-medium">0706 202 222</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="md:col-span-2 space-y-6">
+        <div class="rounded-xl overflow-hidden border border-outline-variant">
+          <img src="assets/img/dining-vibe.png" alt="Dining at Armaan Restaurant" class="w-full h-44 object-cover" />
+        </div>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6">
+          <h3 class="font-serif text-xl font-semibold mb-4">Prefer to talk to us?</h3>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">call</span><a href="tel:+254706202222" class="hover:text-primary">0706 202 222</a></li>
+            <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">chat</span><a href="https://wa.me/254706202222?text=Hello%20Armaan%20Restaurant%2C%20I'd%20like%20to%20book%20a%20table." target="_blank" rel="noopener" class="hover:text-primary">Message us on WhatsApp</a></li>
+            <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary">location_on</span><span>Mpaka Road, Zahid Park,<br/>Westlands, Nairobi</span></li>
+            <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary">schedule</span><span>Open daily<br/>12:00 PM – 10:00 PM</span></li>
+          </ul>
+        </div>
+        <div class="bg-primary/5 border border-primary/15 rounded-xl p-6">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-primary mb-2">Good to know</p>
+          <p class="text-sm text-secondary leading-relaxed">Large group or private event? Let us know your numbers in the requests box and we'll arrange seating. Takeaway and delivery are also available on the same number.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-charcoal-accent text-white pt-16 pb-8">
+  <div class="max-w-container mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div><span class="font-serif text-2xl text-white font-semibold block mb-3">Armaan Restaurant</span><p class="text-white/60 text-sm leading-relaxed max-w-xs">Authentic Indian, Mughlai &amp; tandoori cuisine, served warm in the heart of Westlands, Nairobi.</p></div>
+    <div><p class="text-[11px] font-bold uppercase tracking-wider text-gold mb-4">Explore</p><ul class="space-y-2.5 text-sm text-white/70"><li><a href="menu.html" class="hover:text-white">Menu</a></li><li><a href="reservations.html" class="hover:text-white">Reservations</a></li><li><a href="about.html" class="hover:text-white">About Us</a></li><li><a href="contact.html" class="hover:text-white">Contact</a></li></ul></div>
+    <div><p class="text-[11px] font-bold uppercase tracking-wider text-gold mb-4">Visit</p><ul class="space-y-2.5 text-sm text-white/70"><li>Mpaka Road, Zahid Park</li><li>Westlands, Nairobi</li><li><a href="tel:+254706202222" class="hover:text-white">0706 202 222</a></li><li>Open daily · 12pm – 10pm</li></ul></div>
+    <div><p class="text-[11px] font-bold uppercase tracking-wider text-gold mb-4">Follow</p><ul class="space-y-2.5 text-sm text-white/70"><li><a href="#" class="hover:text-white">Instagram</a></li><li><a href="#" class="hover:text-white">Facebook</a></li><li><a href="https://wa.me/254706202222" target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a></li></ul></div>
+  </div>
+  <div class="max-w-container mx-auto px-gutter mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-2 text-xs text-white/40">
+    <p>© <span data-year>2026</span> Armaan Restaurant, Nairobi. All rights reserved.</p>
+    <p>Mpaka Road · Westlands · Nairobi, Kenya</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/254706202222?text=Hello%20Armaan%20Restaurant!" target="_blank" rel="noopener" class="fab-whatsapp" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.13 6.74 3.05 9.38L1.05 31.4l6.2-1.98A15.9 15.9 0 0 0 16 32C24.83 32 32 24.82 32 16S24.83 0 16.004 0zm9.32 22.6c-.39 1.1-1.94 2.01-3.17 2.28-.84.18-1.94.32-5.64-1.21-4.73-1.96-7.78-6.77-8.02-7.08-.23-.31-1.92-2.56-1.92-4.88s1.22-3.46 1.65-3.94c.36-.39.94-.57 1.5-.57.18 0 .34.01.49.02.43.02.64.04.92.71.35.83 1.2 2.88 1.3 3.09.1.21.17.46.03.74-.13.28-.2.45-.4.69-.2.24-.42.53-.6.71-.2.2-.41.42-.18.81.23.39 1.03 1.7 2.22 2.76 1.53 1.36 2.79 1.78 3.22 1.96.32.13.7.1.94-.16.3-.32.67-.85 1.04-1.37.27-.37.6-.42.95-.29.36.12 2.27 1.07 2.66 1.26.39.2.65.29.74.45.1.18.1.92-.29 2.02z"/></svg>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
